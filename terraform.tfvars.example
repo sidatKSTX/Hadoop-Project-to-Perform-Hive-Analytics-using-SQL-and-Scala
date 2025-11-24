@@ -1,0 +1,17 @@
+# AWS Configuration
+aws_region = "us-east-2"
+
+# Project Configuration
+project_name = "spark4"
+
+# Network Configuration
+vpc_cidr           = "10.0.0.0/16"
+public_subnet_cidr = "10.0.1.0/24"
+availability_zone  = "us-east-2a"
+
+# EC2 Configuration
+ami_id           = "ami-04985531f48a27ae7"
+instance_type    = "t2.xlarge"
+key_name         = "pro2"
+root_volume_size = 96
+
